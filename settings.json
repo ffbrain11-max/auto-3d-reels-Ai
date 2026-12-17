@@ -1,0 +1,16 @@
+{
+  "channel_name": "Auto 3D Reels AI",
+  "niche": "3D Daily Life Explained",
+  "language": "Hindi",
+  "script_style": "Simple Hinglish",
+  "video_duration": 35,
+  "aspect_ratio": "9:16",
+  "platforms": [
+    "YouTube Shorts",
+    "Instagram Reels"
+  ],
+  "daily_video_count": 1,
+  "auto_publish": false,
+  "approval_required": true,
+  "budget": 0
+}
